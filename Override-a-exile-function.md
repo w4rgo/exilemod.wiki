@@ -1,4 +1,4 @@
-class CfgExileCustomCode 
+`class CfgExileCustomCode 
 {
 	/*
 		You can overwrite every single file of our code without touching it.
@@ -14,4 +14,4 @@ class CfgExileCustomCode
 
 		ExileClient_util_fusRoDah = "myaddon/myfunction.sqf";
 	*/
-};
+};`
